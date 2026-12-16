@@ -1,106 +1,199 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,20&height=180&section=header&text=Vaishali%20Jain&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI%2FML%20Researcher%20%7C%20Developer%20%7C%20Aspiring%20Data%20Scientist&descSize=16&descAlignY=55)
 
-# Hi there, I'm Vaishali Jain! 👋
 
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=36BCF7&width=650&lines=AI%2FML+Researcher+%26+Developer;Aspiring+Data+Scientist;Exploring+Graph+Neural+Networks;Building+Machine+Learning+Models;Interested+in+Portfolio+Optimization)
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=23&duration=2500&pause=900&color=36BCF7&center=true&vCenter=true&width=750&lines=Building+Intelligent+AI+Systems;Exploring+Graph+Neural+Networks;Developing+Machine+Learning+Models;Researching+Machine+Unlearning;Turning+Data+Into+Intelligent+Solutions](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=23\&duration=2500\&pause=900\&color=36BCF7\&center=true\&vCenter=true\&width=750\&lines=Building+Intelligent+AI+Systems;Exploring+Graph+Neural+Networks;Developing+Machine+Learning+Models;Researching+Machine+Unlearning;Turning+Data+Into+Intelligent+Solutions)" alt="Typing animation" />
+\</p>
+
+\<p align="center">
+&#x20; \<a href="[https://github.com/Vaishalijain20](https://github.com/Vaishalijain20)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Vaishalijain20-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Vaishalijain20-181717?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+&#x20; \<img src="[https://img.shields.io/badge/Focus-AI%20%7C%20ML%20%7C%20Data%20Science-087EA4?style=for-the-badge](https://img.shields.io/badge/Focus-AI%20%7C%20ML%20%7C%20Data%20Science-087EA4?style=for-the-badge)" />
+\</p>
+
+---
 
 ## 👩‍💻 About Me
 
-I'm an AI/ML Researcher and Developer pursuing an **Integrated MTech in Computer Science (AI & ML Specialization)** at **South Asian University, New Delhi**.
+I'm **Vaishali Jain**, an AI/ML Engineer and aspiring Data Scientist pursuing an **Integrated MSc–MTech in Computer Science with AI & ML Specialization** at **South Asian University, New Delhi**.
 
-I am passionate about Data Science, Machine Learning, and developing intelligent models to solve real-world problems.
+I love building machine learning models, exploring research problems, and developing intelligent systems that solve real-world challenges.
 
-- 🔬 Exploring Graph Neural Networks for combinatorial optimization.
-- 📈 Researching Machine Learning approaches for Portfolio Optimization.
-- 🧠 Working on Machine Unlearning and model reliability.
-- 💻 Love building, experimenting with, and implementing ML models.
-- ⚛️ Interested in Quantum Computing and Quantum Machine Learning.
-- 🎯 Aspiring to build a career in Data Science and AI/ML research.
+- 🔬 Exploring Graph Neural Networks for Quantum Physics-inspired Ising Spin Glass Optimization.
+- 📊 Interested in Data Science, predictive modeling and Portfolio Optimization.
+- 🧠 Exploring Generative AI, Large Language Models and intelligent systems.
+- 🔐 Researching Machine Unlearning and trustworthy AI.
+- ⚡ Building end-to-end AI applications and data-driven solutions.
+- 🎯 Aspiring to contribute to impactful AI research and Data Science applications.
+
+---
+
+## 🎓 Education
+
+| Institution            | Degree                                             | Academic Performance |
+| :--------------------- | :------------------------------------------------- | :------------------- |
+| South Asian University | Integrated MSc–MTech in Computer Science (AI & ML) | 8.70/10              |
+| Jiwaji University      | BSc (Hons.) Mathematics                            | 8.81/10              |
+
+---
+
+## 🏆 Achievements & Recognition
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/🥈\_2nd_Place-Productathon_2026-FFD700?style=for-the-badge](https://img.shields.io/badge/🥈_2nd_Place-Productathon_2026-FFD700?style=for-the-badge)" />
+&#x20; \<img src="[https://img.shields.io/badge/🥇\_1st_Place-Research_Poster_Showcase-FFD700?style=for-the-badge](https://img.shields.io/badge/🥇_1st_Place-Research_Poster_Showcase-FFD700?style=for-the-badge)" />
+\</p>
+
+### 🥈 2nd Place – Productathon 2026
+
+**E-Summit | IIT Roorkee**
+
+Developed HPCL Sentinel, an AI-driven B2B Sales Intelligence Platform.
+
+### 🥇 1st Place – Research Poster Showcase
+
+**South Asian University**
+
+Presented a research poster on Machine Unlearning.
+
+---
+
+## 🚀 Featured Projects
+
+### 🏆 01. HPCL Sentinel
+
+**AI-Driven B2B Sales Intelligence Platform**
+
+\<kbd>AI\</kbd> \<kbd>NLP\</kbd> \<kbd>Predictive Analytics\</kbd> \<kbd>WhatsApp Integration\</kbd>
+
+- Built an autonomous AI platform to bridge the B2B lead generation gap.
+- Harvested 600+ NLP-based signals.
+- Supported 15+ product mappings.
+- Integrated real-time WhatsApp delivery for field officers.
+- Developed a dynamic feedback loop to retrain AI scoring models and improve targeting accuracy.
+
+\<sub>🏆 2nd Place – Productathon, E-Summit 2026, IIT Roorkee\</sub>
+
+### 🛡️ 02. AI Digital Public Safety Intelligence Platform
+
+**ET AI Hackathon 2026 | AI for Digital Public Safety**
+
+\<kbd>Generative AI\</kbd> \<kbd>Multimodal AI\</kbd> \<kbd>Graph AI\</kbd> \<kbd>NLP\</kbd>
+
+- Developed a predictive AI platform against digital arrest and cyber extortion scams.
+- Processed multimodal evidence including audio, screenshots and fake warrants.
+- Integrated translation and communication across five regional languages.
+- Automated WhatsApp emergency dispatches to Cyber Cell duty officers.
+- Designed a role-based Law Enforcement Command Center with an RBI bank-account freeze trigger and automated forensic reporting.
+- Developed a Graph AI engine to map multi-victim money-mule networks to crime hubs.
+
+### 🛒 03. SMARTSHOP
+
+**AI Shopping Assistant – AI-Integrated IoT Retail Ecosystem**
+
+\<kbd>MERN Stack\</kbd> \<kbd>AI\</kbd> \<kbd>IoT\</kbd> \<kbd>UPI\</kbd>
+
+- Developed a MERN Stack application for intelligent retail operations.
+- Implemented real-time barcode scanning.
+- Integrated AI-driven inventory mapping for recipes.
+- Engineered secure UPI payment integration using QR codes and deep linking.
+- Developed a weight-based security-check module for automated cart validation and integrity.
+
+### ✈️ 04. Aero-Sentinel
+
+**Autonomous Aviation Logistics Resiliency Engine**
+
+\<kbd>Gemini AI\</kbd> \<kbd>Spatial Algorithms\</kbd> \<kbd>Human-in-the-Loop\</kbd>
+
+- Built an AI-powered emergency supply chain platform.
+- Used Gemini AI to extract component targets from unstructured aircraft maintenance logs.
+- Implemented nearest-neighbor spatial algorithms for routing critical parts.
+- Integrated automated real-time messaging alerts.
+- Developed a Human-in-the-Loop dashboard for engineer consensus and dispatch authorization.
+
+\<sub>Team Project – Far Away 2026\</sub>
 
 ---
 
 ## 🔬 Research Interests
 
-- Graph Neural Networks (GNNs)
-- Machine Learning & Deep Learning
-- Data Science & Predictive Modeling
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Graph_Neural_Networks-Research-2563EB?style=flat-square](https://img.shields.io/badge/Graph_Neural_Networks-Research-2563EB?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Machine_Unlearning-Research-7C3AED?style=flat-square](https://img.shields.io/badge/Machine_Unlearning-Research-7C3AED?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Portfolio_Optimization-Research-059669?style=flat-square](https://img.shields.io/badge/Portfolio_Optimization-Research-059669?style=flat-square)" />
+&#x20; \<img src="[https://img.shields.io/badge/Generative_AI-Research-DB2777?style=flat-square](https://img.shields.io/badge/Generative_AI-Research-DB2777?style=flat-square)" />
+\</p>
+
+- Graph Neural Networks and Deep Learning
+- Machine Learning and Predictive Modeling
 - Portfolio Optimization
-- Combinatorial Optimization
 - Machine Unlearning
-- Ising Spin Glass Models
-- Quantum Machine Learning
+- Generative AI and Large Language Models
+- Quantum Computing and Quantum Machine Learning
+- Ising Spin Glass Optimization
+- Natural Language Processing
+- Computer Vision
+- Mathematical Optimization and Cryptography
 
 ---
 
-## 🚀 Research & Projects
+## ⚙️ Tech Stack & Tools
 
-| Project | Description |
-|:---|:---|
-| 🧠 **GNN for Ising Spin Glass Models** | Exploring Graph Neural Networks for solving combinatorial optimization problems involving Ising spin glass models. |
-| 📈 **Portfolio Optimization** | Exploring machine learning approaches for financial portfolio optimization and forecasting. |
-| 🔐 **Machine Unlearning** | Investigating techniques to remove the influence of selected training data from ML models. |
-| ⚛️ **Quantum Computing** | Exploring quantum algorithms, quantum optimization and quantum machine learning. |
+### Programming Languages
 
----
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,c,matlab,mysql](https://skillicons.dev/icons?i=python,java,c,matlab,mysql)" />
+\</p>
 
-## 🛠️ Technical Skills
+### Machine Learning & Data Science
 
-**Programming Languages**
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn](https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn)" />
+\</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-orange?style=for-the-badge&logo=mathworks&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+`NumPy` · `Pandas` · `Scikit-learn` · `TensorFlow` · `PyTorch`
 
-**Machine Learning & Data Science**
+### Web Development & Frameworks
 
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NetworkX](https://img.shields.io/badge/NetworkX-333333?style=for-the-badge)
-![DGL](https://img.shields.io/badge/DGL-Graph_Learning-blue?style=for-the-badge)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,nodejs,fastapi,mongodb,postgres](https://skillicons.dev/icons?i=react,nodejs,fastapi,mongodb,postgres)" />
+\</p>
 
-**Development Tools**
+### Developer Tools
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Anaconda](https://img.shields.io/badge/Anaconda-44A833?style=for-the-badge&logo=anaconda&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,vscode,anaconda](https://skillicons.dev/icons?i=git,github,docker,linux,vscode,anaconda)" />
+\</p>
+
+`Jupyter Notebook` · `Twilio` · `NetworkX` · `DGL`
 
 ---
 
-## 📊 GitHub Statistics
+## 📊 GitHub Analytics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Vaishalijain20&show_icons=true&theme=tokyonight&hide_border=true)
+\<p align="center">   \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Vaishalijain20&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Vaishalijain20\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics" />   \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Vaishalijain20&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Vaishalijain20\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Vaishalijain20&layout=compact&theme=tokyonight&hide_border=true)
+\<p align="center">   \<img width="75%" src="[https://streak-stats.demolab.com?user=Vaishalijain20&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Vaishalijain20\&theme=tokyonight\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=Vaishalijain20&theme=tokyonight&hide_border=true)
-
----
-
-## 🌱 Currently Learning
-
-- Advanced Graph Neural Networks
-- Deep Learning and Model Optimization
-- Financial Machine Learning
-- Statistical Learning and Data Analysis
-- Research-oriented ML Model Development
+\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Vaishalijain20&theme=tokyo-night&hide_border=true&area=true](https://github-readme-activity-graph.vercel.app/graph?username=Vaishalijain20\&theme=tokyo-night\&hide_border=true\&area=true)" width="100%" alt="Contribution Activity Graph" /> \</p>
 
 ---
 
-## 🤝 Let's Connect!
+## 🌱 Currently Exploring
 
-I'm always interested in connecting with researchers, developers, and people passionate about AI, Machine Learning, and Data Science.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vaishali-jain-b745a4310/)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)](https://github.com/Vaishalijain20)
-
-![Profile Views](https://komarev.com/ghpvc/?username=Vaishalijain20&label=Profile%20Views&color=blue&style=flat)
+- Advanced Graph Neural Network architectures.
+- Machine Learning for financial and portfolio optimization.
+- LLM-based intelligent applications.
+- Research-driven Machine Learning model development.
+- AI-powered predictive systems.
 
 ---
 
-*Building intelligent models, exploring research ideas, and turning data into meaningful insights.* 💙
+## 🤝 Let's Connect
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/vaishali-jain-b745a4310/](https://www.linkedin.com/in/vaishali-jain-b745a4310/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:vaishalijain201002\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/Vaishalijain20](https://github.com/Vaishalijain20)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+
+\<p align="center">   \<img src="[https://komarev.com/ghpvc/?username=Vaishalijain20&label=Profile%20Views&color=36BCF7&style=flat-square](https://komarev.com/ghpvc/?username=Vaishalijain20\&label=Profile%20Views\&color=36BCF7\&style=flat-square)" /> \</p>
+
+\<p align="center">   \<i>"Research. Experiment. Build. Innovate."\</i> \</p>
+
